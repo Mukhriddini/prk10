@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анализатор и очиститель текста</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Анализатор и очиститель текста</h1>
+    <p>Поиск контактов и цен, очистка текста и подсветка совпадений</p>
+  </header>
+
+  <main>
+
+  <section>
+    <h2><label for="source">Исходный текст</label></h2>
+    <textarea id="source" rows="10" placeholder="Вставьте или напишите текст…"></textarea>
+    <div class="buttons">
+      <button type="button" id="insert-btn" class="secondary">Вставить тестовый текст</button>
+      <button type="button" id="parse-btn">Найти данные</button>
+      <button type="button" id="clean-btn">Очистить текст</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Найденные данные</h2>
+    <div id="results" class="results"></div>
+  </section>
+
+  <section>
+    <h2>Очищенный текст</h2>
+    <div id="cleaned" class="text-box"></div>
+    <p id="stats"></p>
+  </section>
+
+  <section>
+    <h2>Живой поиск</h2>
+    <input type="search" id="search" placeholder="Что искать? Например: +7 или .com" aria-label="Поиск по тексту">
+    <label class="checkbox">
+      <input type="checkbox" id="case-sensitive"> Учитывать регистр
+    </label>
+    <p class="counter">Найдено совпадений: <span id="match-count">0</span></p>
+    <div id="preview" class="text-box"></div>
+  </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
